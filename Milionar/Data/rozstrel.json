@@ -1,0 +1,37 @@
+[
+    {
+        "Text": "Seřaďte planety podle vzdálenosti od Slunce od nejkratší po nejdelší",
+        "Odpovedi": [ "Mars", "Merkur", "Země", "Venuše" ],
+        "SpravnePoradi": [ 1, 3, 2, 0 ]
+    },
+    {
+        "Text": "Seřaďte planety podle vzdálenosti od Slunce od nejdelší po nejkratší",
+        "Odpovedi": [ "Merkur", "Venuše", "Mars", "Země" ],
+        "SpravnePoradi": [ 2, 3, 1, 0 ]
+    },
+    {
+        "Text": "Seřaďte čísla od nejmenšího po největší",
+        "Odpovedi": [ "42", "7", "19", "3" ],
+        "SpravnePoradi": [ 3, 1, 2, 0 ]
+    },
+    {
+        "Text": "Seřaďte roční období podle pořadí v roce",
+        "Odpovedi": [ "Léto", "Zima", "Jaro", "Podzim" ],
+        "SpravnePoradi": [ 2, 0, 3, 1 ]
+    },
+    {
+        "Text": "Seřaďte kontinenty podle rozlohy od největšího po nejmenší",
+        "Odpovedi": [ "Afrika", "Evropa", "Asie", "Austrálie" ],
+        "SpravnePoradi": [ 2, 0, 1, 3 ]
+    },
+    {
+        "Text": "Seřaďte letopočty od nejstaršího po nejnovější",
+        "Odpovedi": [ "2010", "2000", "2001", "1998" ],
+        "SpravnePoradi": [ 3, 1, 2, 0 ]
+    },
+    {
+        "Text": "Seřaďte jednotky času od nejkratší po nejdelší",
+        "Odpovedi": [ "Hodina", "Sekunda", "Den", "Minuta" ],
+        "SpravnePoradi": [ 1, 3, 0, 2 ]
+    }
+]

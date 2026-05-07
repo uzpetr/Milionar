@@ -1,0 +1,128 @@
+[
+    {
+        "Text": "Jaké je hlavní město ČR?",
+        "Odpovedi": [ "Praha", "Brno", "Ostrava", "Plzeň" ],
+        "SpravnyIndex": 0,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Jaké je hlavní město Slovenska?",
+        "Odpovedi": [ "Praha", "Bratislava", "Vídeň", "Budapešť" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Kolik má týden dní?",
+        "Odpovedi": [ "5", "6", "8", "7" ],
+        "SpravnyIndex": 3,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Jaká barva vznikne smícháním modré a žluté?",
+        "Odpovedi": [ "Zelená", "Fialová", "Oranžová", "Hnědá" ],
+        "SpravnyIndex": 0,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Které zvíře štěká?",
+        "Odpovedi": [ "Kočka", "Pes", "Kráva", "Kůň" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Kolik je 28 + 31?",
+        "Odpovedi": [ "58", "43", "59", "61" ],
+        "SpravnyIndex": 2,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Jak se jmenuje naše planeta?",
+        "Odpovedi": [ "Mars", "Venuše", "Země", "Jupiter" ],
+        "SpravnyIndex": 2,
+        "Obtiznost": "Lehka"
+    },
+    {
+        "Text": "Kolik má člověk chromozomů?",
+        "Odpovedi": [ "23", "46", "44", "48" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Který autor napsal dílo Romeo a Julie?",
+        "Odpovedi": [ "Karel Čapek", "William Shakespeare", "Molière", "Goethe" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Kolik má člověk kostí v dospělosti?",
+        "Odpovedi": [ "206", "210", "198", "220" ],
+        "SpravnyIndex": 0,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Jaký je chemický symbol pro vodu?",
+        "Odpovedi": [ "CO2", "O2", "NaCl", "H2O" ],
+        "SpravnyIndex": 3,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Který kontinent je největší?",
+        "Odpovedi": [ "Afrika", "Evropa", "Asie", "Austrálie" ],
+        "SpravnyIndex": 2,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Jak se jmenuje nejvyšší hora světa?",
+        "Odpovedi": [ "K2", "Mount Everest", "Mont Blanc", "Elbrus" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "Který jazyk se používá v Brazílii?",
+        "Odpovedi": [ "Španělština", "Portugalština", "Angličtina", "Francouzština" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Stredni"
+    },
+    {
+        "Text": "V jakém roce začala první světová válka?",
+        "Odpovedi": [ "1916", "1913", "1917", "1914" ],
+        "SpravnyIndex": 3,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Který prvek má protonové číslo 1?",
+        "Odpovedi": [ "Helium", "Vodík", "Kyslík", "Dusík" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Kdo byl prvním prezidentem Československa?",
+        "Odpovedi": [ "Edvard Beneš", "Tomáš Garrigue Masaryk", "Václav Havel", "Ludvík Svoboda" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Jak se nazývá proces přeměny vody na páru?",
+        "Odpovedi": [ "Kondenzace", "Sublimace", "Vypařování", "Tání" ],
+        "SpravnyIndex": 2,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Kolik nul má číslo jedna miliarda?",
+        "Odpovedi": [ "6", "9", "12", "3" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Který stát má největší rozlohu na světě?",
+        "Odpovedi": [ "USA", "Kanada", "Čína", "Rusko" ],
+        "SpravnyIndex": 3,
+        "Obtiznost": "Tezka"
+    },
+    {
+        "Text": "Který fyzik formuloval zákony pohybu?",
+        "Odpovedi": [ "Albert Einstein", "Isaac Newton", "Nikola Tesla", "Galileo Galilei" ],
+        "SpravnyIndex": 1,
+        "Obtiznost": "Tezka"
+    }
+]
